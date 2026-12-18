@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asilbek Xudoyberdiyev</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Manrope:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="gx" aria-hidden="true"></canvas>
+<canvas id="bh" aria-hidden="true"></canvas>
+<div class="rocket" aria-hidden="true">
+  <svg viewBox="-30 -50 60 110">
+    <path class="flame" d="M-8 22 Q0 58 8 22Z" fill="#ffc93c"/>
+    <path class="flame f2" d="M-4 22 Q0 44 4 22Z" fill="#fff"/>
+    <path d="M0 -44 C16 -28 18 0 12 22 L-12 22 C-18 0 -16 -28 0 -44Z" fill="#eef0ff" stroke="#1e9bff" stroke-width="2.5"/>
+    <circle cx="0" cy="-12" r="6.5" fill="#1e9bff" stroke="#020611" stroke-width="2"/>
+    <path d="M-12 6 L-26 26 L-12 22Z M12 6 L26 26 L12 22Z" fill="#14e3a0"/>
+  </svg>
+</div>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">A<span>X</span></a>
+  <div class="menu">
+    <a href="#about">Men haqimda</a>
+    <a href="#auraway">AuraWay</a>
+    <a href="#social">Tarmoqlar</a>
+    <a href="#contact">Aloqa</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="floor" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hud-line"><span>SYS // ONLINE</span><span class="sep"></span><span id="clock">00:00:00</span></div>
+    <span class="tag"><i></i>AuraWay · CEO</span>
+    <h1>Asilbek <span class="glitch glow-p" data-text="Xudoyberdiyev">Xudoyberdiyev</span></h1>
+    <div class="typed" id="typed"></div>
+    <div class="btns">
+      <a class="btn" href="#about">Men haqimda</a>
+      <a class="btn pk" href="#contact">Bog'lanish</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about"><div class="wrap">
+  <h2>Men <span class="glow-c">haqimda</span></h2>
+  <div class="facts">
+    <div class="fact hud"><small>01 · yosh</small><b class="age">18</b></div>
+    <div class="fact hud"><small>02 · tug'ilgan sana</small><b>26.08.2008</b></div>
+    <div class="fact hud" style="--hc:var(--gold)"><small>03 · lavozim</small><b>CEO</b><span>AuraWay asoschisi</span></div>
+    <div class="fact hud" style="--hc:var(--pk)"><small>04 · ta'lim</small><b>Cyber University</b><span>kiberxavfsizlik muhandisligi</span></div>
+  </div>
+  <div class="skills">
+    <span data-i="code">HTML &amp; CSS</span>
+    <span data-i="code">JavaScript</span>
+    <span data-i="shield">Kiberxavfsizlik</span>
+    <span data-i="rocket">Startap boshqaruvi</span>
+  </div>
+</div></section>
+
+<section id="auraway"><div class="wrap">
+  <div class="aura hud" style="--hc:var(--gold)">
+    <small class="mono">startap</small>
+    <h2 class="aura-name">AuraWay</h2>
+    <p class="aura-role">Asoschi va CEO — <b>Asilbek Xudoyberdiyev</b></p>
+  </div>
+</div></section>
+
+<section id="social"><div class="wrap">
+  <h2>Ijtimoiy <span class="glow-c">tarmoqlar</span></h2>
+  <div class="socials">
+    <a class="soc hud" href="https://instagram.com/a.xudoyberiyev0826" target="_blank" rel="noopener" style="--hc:#14e3a0"><div class="ico" data-i="ig"></div><b>Instagram</b><span>@a.xudoyberiyev0826</span></a>
+    <a class="soc hud" href="https://t.me/asilbek200826" target="_blank" rel="noopener" style="--hc:#1e9bff"><div class="ico" data-i="tg"></div><b>Telegram</b><span>@asilbek200826</span></a>
+    <a class="soc hud" href="https://www.linkedin.com/in/asilbek-xudoyberdiyev-a54853447" target="_blank" rel="noopener" style="--hc:#5cc8ff"><div class="ico" data-i="in"></div><b>LinkedIn</b><span>asilbek xudoyberdiyev</span></a>
+    <a class="soc hud" href="https://github.com/saropovnozim5-arch" target="_blank" rel="noopener" style="--hc:#ffc93c"><div class="ico" data-i="gh"></div><b>GitHub</b><span>saropovnozim5-arch</span></a>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact hud" style="--hc:var(--pk)">
+    <h2>Aloqa</h2>
+    <a class="phone" href="tel:+998940383608">+998 94 038 36 08</a>
+    <div class="btns">
+      <a class="btn" href="https://t.me/asilbek200826" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn pk" href="https://instagram.com/a.xudoyberiyev0826" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>© <span id="yr">2026</span> Asilbek Xudoyberdiyev</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
